@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfolio von Joannis Papatheodorou - Creative Developer, Musiker & Content Creator." />
+    <title>Joannis Papatheodorou | Creative Dev</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="/tailwind.js"></script>
+
+    <!-- Local Fonts -->
+    <link rel="stylesheet" href="/fonts.css">
+
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+              display: ['"Outfit"', 'sans-serif'],
+            },
+            colors: {
+              background: '#020617', // Slate 950
+              surface: '#0f172a',    // Slate 900
+              primary: {
+                400: '#818cf8',
+                500: '#6366f1',
+                600: '#4f46e5',
+                glow: 'rgba(99, 102, 241, 0.5)'
+              },
+              accent: {
+                pink: '#ec4899',
+                cyan: '#06b6d4',
+                purple: '#a855f7'
+              }
+            },
+            animation: {
+              'float': 'float 8s ease-in-out infinite',
+              'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'glow': 'glow 2s ease-in-out infinite alternate',
+            },
+            keyframes: {
+              float: {
+                '0%, 100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-20px)' },
+              },
+              glow: {
+                '0%': { boxShadow: '0 0 20px -10px rgba(99, 102, 241, 0.5)' },
+                '100%': { boxShadow: '0 0 30px 0px rgba(168, 85, 247, 0.6)' }
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #020617;
+        color: #f8fafc;
+      }
+      /* Dark Scrollbar */
+      ::-webkit-scrollbar { width: 10px; }
+      ::-webkit-scrollbar-track { background: #020617; }
+      ::-webkit-scrollbar-thumb { 
+        background: #334155; 
+        border-radius: 5px; 
+        border: 2px solid #020617;
+      }
+      ::-webkit-scrollbar-thumb:hover { background: #475569; }
+      
+      .glass-panel {
+        background: rgba(15, 23, 42, 0.6);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+      }
+      
+      .text-gradient {
+        background: linear-gradient(to right, #818cf8, #c084fc, #f472b6);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+    </style>
+    
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
